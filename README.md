@@ -163,9 +163,19 @@ This starts at the VCF. Calling and annotation happen upstream —
 
 It does no germline filtering and makes no somatic claim. If your samples
 have no matched normal, this table is germline-dominated and nothing here
-changes that; see the note in
-[RIG-WES-Pipeline](https://github.com/navinvent/RIG-WES-Pipeline) about what
-that costs.
+changes that.
+
+That is worth being concrete about, because the usual substitute does not
+close the gap. Gating on population allele frequency — dropping anything
+common in gnomAD — is necessary and nowhere near sufficient: on an exome set
+measured this way it took indels from 72,133 to 40,878 per sample against a
+roughly 41-fold excess, which still leaves the spectrum dominated by
+inherited variation. It is also easy to under-apply: an unnormalised gnomAD
+join matched 0.1% of indels, rising to 45% only once both sides were
+decomposed and left-aligned, and a gate that matches nothing reports a clean
+pass. Only tumour/normal subtraction actually makes a somatic claim
+available. If you have no normal, say so in the output rather than filtering
+until the numbers look plausible.
 
 ## Licence
 
