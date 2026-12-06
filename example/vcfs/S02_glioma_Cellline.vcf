@@ -1,0 +1,6 @@
+##fileformat=VCFv4.2
+##source=synthetic-example-not-real-data
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO
+chr1	100000	.	C	T	45.0	PASS	DP=22;ANN=T|missense_variant|MODERATE|TP53|ENSG00000141510|transcript|ENST00000269305|protein_coding|5/11|c.524G>A|p.Arg175His|700/2579|524/1182|175/393||
+chr5	500000	.	G	GA	88.0	PASS	DP=61;ANN=GA|frameshift_variant|HIGH|NF1|ENSG00000196712|transcript|ENST00000358273|protein_coding|20/57|c.2033dupA|p.Ser679fs|2200/8520|2033/8457|679/2818||
+chr6	600000	.	A	T	30.0	PASS	DP=15;ANN=T|stop_gained|HIGH|CDKN2A|ENSG00000147889|transcript|ENST00000304494|protein_coding|2/3|c.238C>T|p.Arg80*|400/1200|238/471|80/156||

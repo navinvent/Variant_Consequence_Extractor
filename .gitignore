@@ -1,0 +1,33 @@
+# Base R only; nothing to build, nothing to vendor.
+.Rhistory
+.RData
+.Rproj.user/
+.Renviron
+*.Rproj
+.DS_Store
+
+# Real variant data must never land here. The two VCFs under example/ are
+# synthetic and are force-added; anything else matching these is yours.
+*.vcf
+*.vcf.gz
+*.bcf
+*.bam
+*.bai
+*.cram
+*.qs
+*.rds
+*.RData
+
+# Output
+*.tsv
+*.csv
+*.html
+*_files/
+*.nb.html
+
+# Positron / VS Code virtual-document temp files: an .r extension on a
+# dotfile, so an extension allowlist does not catch them.
+.vdoc*
+*.tmp
+*~
+*.bak

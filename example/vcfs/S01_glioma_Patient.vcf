@@ -1,0 +1,9 @@
+##fileformat=VCFv4.2
+##source=synthetic-example-not-real-data
+##INFO=<ID=ANN,Number=.,Type=String,Description="Functional annotations: 'Allele | Annotation | Annotation_Impact | Gene_Name | Gene_ID | Feature_Type | Feature_ID | Transcript_BioType | Rank | HGVS.c | HGVS.p | cDNA.pos / cDNA.length | CDS.pos / CDS.length | AA.pos / AA.length | Distance | ERRORS / WARNINGS / INFO'">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO
+chr1	100000	.	C	T	60.0	PASS	DP=40;ANN=T|missense_variant|MODERATE|TP53|ENSG00000141510|transcript|ENST00000269305|protein_coding|5/11|c.524G>A|p.Arg175His|700/2579|524/1182|175/393||
+chr1	100500	.	G	A	12.0	PASS	DP=8;ANN=A|synonymous_variant|LOW|EGFR|ENSG00000146648|transcript|ENST00000275493|protein_coding|3/28|c.321C>T|p.Ser107Ser|500/5616|321/3633|107/1210||
+chr2	200000	.	A	G	99.0	PASS	DP=55;ANN=G|missense_variant&splice_region_variant|MODERATE|PTEN|ENSG00000171862|transcript|ENST00000371953|protein_coding|5/9|c.388C>G|p.Arg130Gly|1100/8540|388/1212|130/403||
+chr3	300000	.	CT	C,CTT,CTTT	80.0	PASS	DP=30;ANN=C|frameshift_variant|HIGH|ATRX|ENSG00000085224|transcript|ENST00000373344|protein_coding|9/35|c.1234delT|p.Ser412fs|1300/10000|1234/7475|412/2492||,CTT|inframe_insertion|MODERATE|ATRX|ENSG00000085224|transcript|ENST00000373344|protein_coding|9/35|c.1234dupT|p.Ser412dup|1300/10000|1234/7475|412/2492||,CTTT|inframe_insertion|MODERATE|ATRX|ENSG00000085224|transcript|ENST00000373344|protein_coding|9/35|c.1234_1235dupTT|p.Ser412_Leu413dup|1300/10000|1234/7475|412/2492||
+chr4	400000	.	T	C	75.0	PASS	DP=44;ANN=C|intron_variant|MODIFIER|IDH1|ENSG00000138413|transcript|ENST00000345146|protein_coding|3/9|c.300+25A>G||||||
